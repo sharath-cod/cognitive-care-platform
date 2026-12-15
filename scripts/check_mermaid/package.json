@@ -1,0 +1,1 @@
+{ "name": "mm", "private": true, "type": "module", "dependencies": { "mermaid": "10.9.3", "jsdom": "25.0.1" } }

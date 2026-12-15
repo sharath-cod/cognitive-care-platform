@@ -1,0 +1,16 @@
+.env
+*.env.local
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+build/
+.dart_tool/
+*.db
+*.sqlite
+pgdata/
+.DS_Store
+.idea/
+.vscode/
+coverage/

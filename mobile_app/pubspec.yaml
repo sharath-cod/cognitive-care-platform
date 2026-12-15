@@ -1,0 +1,38 @@
+name: cognitive_care
+description: Offline-first cognitive gaming and memory assistance app (assistive, not diagnostic).
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  http: ^1.2.2
+  flutter_secure_storage: ^9.2.2
+  connectivity_plus: ^6.0.5
+  uuid: ^4.4.2
+  shared_preferences: ^2.2.3
+  crypto: ^3.0.3
+  flutter_local_notifications: ^17.2.2   # 17.x API (zonedSchedule needs uiLocalNotificationDateInterpretation)
+  timezone: ^0.9.4
+  image_picker: ^1.1.2
+  path_provider: ^2.1.4
+  url_launcher: ^6.3.0
+  geolocator: ^12.0.0
+  speech_to_text: ^7.0.0     # platform speech recognition (NOT tested for any language yet)
+  flutter_tts: ^4.2.0        # platform text-to-speech (NOT tested for any language yet)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  sqflite_common_ffi: ^2.3.3
+
+flutter:
+  uses-material-design: true
